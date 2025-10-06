@@ -64,12 +64,11 @@ stars.forEach((star, index) => {
     star.classList.remove("text-yellow-400");
   }
 
-  // تنظیم ایونت کلیک برای هر ستاره
   star.addEventListener("click", () => {
     const isYellow = star.classList.contains("text-yellow-400");
     star.classList.toggle("text-yellow-400", !isYellow);
     star.classList.toggle("text-gray-400", isYellow);
-    savedState[index] = !isYellow; // به‌روزرسانی وضعیت در آرایه
-    localStorage.setItem("starsState", JSON.stringify(savedState)); // ذخیره در LocalStorage
+    savedState[index] = !isYellow; 
+    localStorage.setItem("starsState", JSON.stringify(savedState)); 
   });
 });
